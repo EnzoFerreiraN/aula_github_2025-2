@@ -1,0 +1,2 @@
+<h1 align="center">PROJETO AULA GITHUB 2025.2</h1>
+Projeto desenvolvido na disciplina de Engenharia de Software II, com o objetivo de praticar o uso do GitHub para controle de versão e colaboração em equipe.
